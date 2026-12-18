@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper below."
+title: "From Translation Equivalence Types to Decoding Parameters: The Hyperparameter Rigidity Gradient in Low, Medium, and High Resource Languages"
+authors:
+  - family-names: Shariati
+    given-names: Habib
+    affiliation: "University of Isfahan"
+    email: habib.shariaty@gmail.com
+  - family-names: Mohammadamini
+    given-names: M.
+    affiliation: "Avignon University"
+    email: mohammad.mohammadamini@univ-avignon.fr
+year: 2026
+repository-code: "https://github.com/habibshariati/HRG"
+license: MIT
+keywords:
+  - machine translation
+  - hyperparameters
+  - translation equivalence
+  - low-resource languages
+  - Sorani Kurdish
+  - TranslateGemma
